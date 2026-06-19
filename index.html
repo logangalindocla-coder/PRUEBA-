@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Proyecto</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    h1 { color: #333; }
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover { background-color: #45a049; }
+  </style>
+</head>
+<body>
+
+  <h1>¡Hola, GitHub! 🚀</h1>
+  <p>Esta es mi primera página de prueba.</p>
+  <button onclick="saludar()">Haz clic aquí</button>
+  <p id="mensaje"></p>
+
+  <script>
+    function saludar() {
+      document.getElementById("mensaje").textContent = "¡Funciona perfectamente!";
+    }
+  </script>
+
+</body>
+</html>
